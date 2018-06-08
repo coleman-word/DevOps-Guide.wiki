@@ -64,7 +64,7 @@ Provisioners:
   shell
 
 
-### Push Command
+# Push Command
 The Packer and Artifact Registry features of Atlas will no longer be actively developed or maintained and will be fully decommissioned. Please see our guide on building immutable infrastructure with Packer on CI/CD for ideas on implementing these features yourself.
 
 The packer push command uploads a template and other required files to the Atlas service, which will run your packer build for you. Learn more about Packer in Atlas.
@@ -108,7 +108,7 @@ If you want to build a private .iso file you can upload the .iso to a secure fil
 
 Once you have added variables in your packer template you can specify credentials or signed URLs using Atlas environment variables, or via the -var flag when you run push.
 
-### Validate Command
+# Validate Command
 The packer validate Packer command is used to validate the syntax and configuration of a template. The command will return a zero exit status on success, and a non-zero exit status on failure. Additionally, if a template doesn't validate, any error messages will be outputted.
 
 Example usage:
